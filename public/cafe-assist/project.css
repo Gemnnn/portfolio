@@ -1,0 +1,12 @@
+.cafe-assist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  background: transparent;
+}
+
+.cafe-assist-actions > a {
+  flex: 1 1 auto;
+  margin-top: 0;
+}
